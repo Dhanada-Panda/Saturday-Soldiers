@@ -27,51 +27,98 @@
   ],
   "planedetails": [
     {
-      "planeid": 1,
-      "planename": "Airbus A320",
+      "planeid": 101,
+      "planename": "Boeing 737 MAX",
       "source": "New York",
-      "destination": "London",
-      "price": 500,
-      "startTime": "08:00",
-      "arrivalTime": "20:00",
-      "totalTime": "12h"
+      "destination": "Chicago",
+      "price": 180,
+      "startTime": "07:00",
+      "arrivalTime": "09:15",
+      "totalTime": "2h 15m"
     },
     {
-      "planeid": 2,
-      "planename": "Boeing 777",
+      "planeid": 102,
+      "planename": "Boeing 737 MAX",
+      "source": "New York",
+      "destination": "Chicago",
+      "price": 200,
+      "startTime": "10:30",
+      "arrivalTime": "12:45",
+      "totalTime": "2h 15m"
+    },
+    {
+      "planeid": 103,
+      "planename": "Boeing 737 MAX",
+      "source": "New York",
+      "destination": "Chicago",
+      "price": 220,
+      "startTime": "15:00",
+      "arrivalTime": "17:15",
+      "totalTime": "2h 15m"
+    },
+
+    {
+      "planeid": 201,
+      "planename": "Airbus A350",
+      "source": "London",
+      "destination": "Paris",
+      "price": 120,
+      "startTime": "06:30",
+      "arrivalTime": "08:00",
+      "totalTime": "1h 30m"
+    },
+    {
+      "planeid": 202,
+      "planename": "Airbus A350",
+      "source": "London",
+      "destination": "Paris",
+      "price": 140,
+      "startTime": "09:15",
+      "arrivalTime": "10:45",
+      "totalTime": "1h 30m"
+    },
+    {
+      "planeid": 203,
+      "planename": "Airbus A350",
+      "source": "London",
+      "destination": "Paris",
+      "price": 160,
+      "startTime": "12:00",
+      "arrivalTime": "13:30",
+      "totalTime": "1h 30m"
+    },
+
+    {
+      "planeid": 301,
+      "planename": "Embraer E195",
       "source": "Los Angeles",
       "destination": "Tokyo",
       "price": 750,
       "startTime": "10:00",
       "arrivalTime": "15:00",
+      "totalTime": "14h"
+    },
+    {
+      "planeid": 302,
+      "planename": "Embraer E195",
+      "source": "Los Angeles",
+      "destination": "Tokyo",
+      "price": 800,
+      "startTime": "13:00",
+      "arrivalTime": "18:00",
+      "totalTime": "14h"
+    },
+    {
+      "planeid": 303,
+      "planename": "Embraer E195",
+      "source": "Los Angeles",
+      "destination": "Tokyo",
+      "price": 850,
+      "startTime": "16:00",
+      "arrivalTime": "21:00",
       "totalTime": "14h"
     }
   ],
-  "bookings": [
-    {},
-    {
-      "id": 1754809125508,
-      "userId": 1754809035720,
-      "planeid": 1,
-      "planename": "Airbus A320",
-      "source": "New York",
-      "destination": "London",
-      "price": 500,
-      "startTime": "08:00",
-      "arrivalTime": "20:00",
-      "totalTime": "12h"
-    },
-    {
-      "id": 1754809477575,
-      "userId": 1754809421029,
-      "planeid": 2,
-      "planename": "Boeing 777",
-      "source": "Los Angeles",
-      "destination": "Tokyo",
-      "price": 750,
-      "startTime": "10:00",
-      "arrivalTime": "15:00",
-      "totalTime": "14h"
-    }
-  ]
+
+  "bookings": []
 }

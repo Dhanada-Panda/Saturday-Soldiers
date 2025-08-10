@@ -90,7 +90,7 @@ app.delete('/api/flights/:id', verifyToken, verifyAdmin, (req, res) => {
 /* ---------------- BOOKINGS ---------------- */
 app.post('/api/bookings', verifyToken, (req, res) => {
     let data = readData();
-    data.bookings.push({ id: Date.now(), userId: req.user.id, ...req.body });
+    data.bookings.push({ id: Date.now(), userId: req.user.id,username: req.user.name, ...req.body });
     writeData(data);
     res.send({ message: 'Booking successful' });
 });

@@ -2,8 +2,11 @@
 body {
   margin: 0;
   padding: 0;
-  background: url('./app/assets/bg.jpg') no-repeat center center fixed;
+  background: url('./app/assets/plane.jpg') no-repeat center center fixed;
   background-size: cover;
   font-family: Arial, sans-serif;
   min-height: 100vh;
 }
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

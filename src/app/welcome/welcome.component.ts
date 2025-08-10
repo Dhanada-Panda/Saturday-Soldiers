@@ -5,7 +5,7 @@ import { Router } from '@angular/router';
 @Component({
   selector: 'app-welcome',
   templateUrl: './welcome.component.html',
-  styleUrls: ['./welcome.component.css']
+  styleUrls: ['./welcome.component.css'],
 })
 export class WelcomeComponent {
   search = { source: '', destination: '' };
@@ -16,11 +16,14 @@ export class WelcomeComponent {
 
   searchFlights() {
     this.api.getFlights().subscribe((allFlights) => {
-      this.flights = allFlights.filter(f =>
-        f.source.toLowerCase() === this.search.source.toLowerCase() &&
-        f.destination.toLowerCase() === this.search.destination.toLowerCase()
+      this.flights = allFlights.filter(
+        (f) =>
+          f.source.toLowerCase() === this.search.source.toLowerCase() &&
+          f.destination.toLowerCase() === this.search.destination.toLowerCase()
       );
-      this.message = this.flights.length ? '' : 'No flights available for this route';
+      this.message = this.flights.length
+        ? ''
+        : 'No flights available for this route';
     });
   }
 
@@ -31,7 +34,32 @@ export class WelcomeComponent {
     });
   }
 
-   goToProfile() {
+  goToProfile() {
     this.router.navigate(['/profile']);
+  }
+
+  sortKey: string = '';
+  sortDirection: 'asc' | 'desc' = 'asc';
+
+  sortFlights(key: string) {
+    if (this.sortKey === key) {
+      this.sortDirection = this.sortDirection === 'asc' ? 'desc' : 'asc';
+    } else {
+      this.sortKey = key;
+      this.sortDirection = 'asc';
+    }
+
+    this.flights.sort((a, b) => {
+      const valA = a[key];
+      const valB = b[key];
+
+      if (typeof valA === 'string' && typeof valB === 'string') {
+        return this.sortDirection === 'asc'
+          ? valA.localeCompare(valB)
+          : valB.localeCompare(valA);
+      }
+
+      return this.sortDirection === 'asc' ? valA - valB : valB - valA;
+    });
   }
 }
