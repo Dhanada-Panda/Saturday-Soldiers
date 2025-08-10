@@ -1,0 +1,77 @@
+{
+  "users": [
+    {
+      "id": 1754806858284,
+      "name": "Sipra",
+      "address": "Berhampur",
+      "username": "Sipra",
+      "password": "$2b$08$Qz7JnpVWe1wRd/Nt3jv6B.KxFA1fRHp.FaHVwIvMJB2I47VEZxFje",
+      "role": "admin"
+    },
+    {
+      "id": 1754809035720,
+      "name": "Dhanada",
+      "address": "Chikiti",
+      "username": "Dhanada",
+      "password": "$2b$08$Syz6VVdn0ePSSro00eLd8e.oJmbVr3OjQaRnyQnpeWUfTkK9Cwjlu",
+      "role": "user"
+    },
+    {
+      "id": 1754809421029,
+      "name": "Abc",
+      "address": "Patrapur",
+      "username": "Abc",
+      "password": "$2b$08$eHMidQQs1ZPvkEUuwASPSeGR8.cX8Ym7dbn/MVSfOhXvwOCKDU3rS",
+      "role": "user"
+    }
+  ],
+  "planedetails": [
+    {
+      "planeid": 1,
+      "planename": "Airbus A320",
+      "source": "New York",
+      "destination": "London",
+      "price": 500,
+      "startTime": "08:00",
+      "arrivalTime": "20:00",
+      "totalTime": "12h"
+    },
+    {
+      "planeid": 2,
+      "planename": "Boeing 777",
+      "source": "Los Angeles",
+      "destination": "Tokyo",
+      "price": 750,
+      "startTime": "10:00",
+      "arrivalTime": "15:00",
+      "totalTime": "14h"
+    }
+  ],
+  "bookings": [
+    {},
+    {
+      "id": 1754809125508,
+      "userId": 1754809035720,
+      "planeid": 1,
+      "planename": "Airbus A320",
+      "source": "New York",
+      "destination": "London",
+      "price": 500,
+      "startTime": "08:00",
+      "arrivalTime": "20:00",
+      "totalTime": "12h"
+    },
+    {
+      "id": 1754809477575,
+      "userId": 1754809421029,
+      "planeid": 2,
+      "planename": "Boeing 777",
+      "source": "Los Angeles",
+      "destination": "Tokyo",
+      "price": 750,
+      "startTime": "10:00",
+      "arrivalTime": "15:00",
+      "totalTime": "14h"
+    }
+  ]
+}
